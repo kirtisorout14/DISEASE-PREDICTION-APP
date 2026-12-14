@@ -1,4 +1,4 @@
-# 🏥 Diabetes Prediction App — Project 1
+# 🏥 Diabetes Prediction App
 
 **An end-to-end Machine Learning web app** that predicts diabetes risk
 from clinical health metrics using Logistic Regression and Random Forest.
